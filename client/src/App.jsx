@@ -34,7 +34,7 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
 const Terms = lazy(() => import('./pages/Terms'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
-function App() {
+function Ap() {
   return (
     <ContactModalProvider>
       <Router>
@@ -94,4 +94,4 @@ function App() {
   )
 }
 
-// export default App
+export default App

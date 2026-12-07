@@ -465,7 +465,7 @@ const Home = () => {
     { name: 'Creative', color: 'text-[#F5A623] bg-amber-50/80 border-amber-200/80' },
   ];
 
-  return (
+  // return (
     <div className="bg-slate-50 font-sans min-h-screen">
       <SEO
         title="DMDY — 360° Digital Growth Partner & Performance Marketing Agency"

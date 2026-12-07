@@ -3,36 +3,36 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/react'
 import { ContactModalProvider } from './context/ContactModalContext'
-import ContactModal from './components/ContactModal'
-import FloatingWhatsApp from './components/FloatingWhatsApp'
-import PageLoader from './components/PageLoader'
-import Navbar from './components/Navbar'
-import Footer from './components/Footer'
+//import ContactModal from './components/ContactModal'
+//import FloatingWhatsApp from './components/FloatingWhatsApp'
+//import PageLoader from './components/PageLoader'
+//import Navbar from './components/Navbar'
+//import Footer from './components/Footer'
 import ProtectedRoute from './components/ProtectedRoute'
 
 // Lazy loaded page components for optimal performance and chunk splitting
-// const Home = lazy(() => import('./pages/Home'))
-// const Services = lazy(() => import('./pages/Services'))
-// const DigitalMarketing360Service = lazy(() => import('./pages/services/DigitalMarketing360Service'))
-// const SeoService = lazy(() => import('./pages/services/SeoService'))
-// const SocialMediaService = lazy(() => import('./pages/services/SocialMediaService'))
-// const GoogleAdsService = lazy(() => import('./pages/services/GoogleAdsService'))
-// const PaidMarketingService = lazy(() => import('./pages/services/PaidMarketingService'))
-// const WebDevelopmentService = lazy(() => import('./pages/services/WebDevelopmentService'))
-// const ContentMarketingService = lazy(() => import('./pages/services/ContentMarketingService'))
-// const GraphicDesignVideoService = lazy(() => import('./pages/services/GraphicDesignVideoService'))
-// const About = lazy(() => import('./pages/About'))
-// const Industries = lazy(() => import('./pages/Industries'))
-// const PricingPage = lazy(() => import('./pages/PricingPage'))
-// const Contact = lazy(() => import('./pages/Contact'))
-// const ThankYou = lazy(() => import('./pages/ThankYou'))
-// const Blog = lazy(() => import('./pages/Blog'))
-// const BlogPost = lazy(() => import('./pages/BlogPost'))
-// const Admin = lazy(() => import('./pages/Admin'))
-// const Login = lazy(() => import('./pages/Login'))
-// const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
-// const Terms = lazy(() => import('./pages/Terms'))
-// const NotFound = lazy(() => import('./pages/NotFound'))
+const Home = lazy(() => import('./pages/Home'))
+const Services = lazy(() => import('./pages/Services'))
+const DigitalMarketing360Service = lazy(() => import('./pages/services/DigitalMarketing360Service'))
+const SeoService = lazy(() => import('./pages/services/SeoService'))
+const SocialMediaService = lazy(() => import('./pages/services/SocialMediaService'))
+const GoogleAdsService = lazy(() => import('./pages/services/GoogleAdsService'))
+const PaidMarketingService = lazy(() => import('./pages/services/PaidMarketingService'))
+const WebDevelopmentService = lazy(() => import('./pages/services/WebDevelopmentService'))
+const ContentMarketingService = lazy(() => import('./pages/services/ContentMarketingService'))
+const GraphicDesignVideoService = lazy(() => import('./pages/services/GraphicDesignVideoService'))
+const About = lazy(() => import('./pages/About'))
+const Industries = lazy(() => import('./pages/Industries'))
+const PricingPage = lazy(() => import('./pages/PricingPage'))
+const Contact = lazy(() => import('./pages/Contact'))
+const ThankYou = lazy(() => import('./pages/ThankYou'))
+const Blog = lazy(() => import('./pages/Blog'))
+const BlogPost = lazy(() => import('./pages/BlogPost'))
+const Admin = lazy(() => import('./pages/Admin'))
+const Login = lazy(() => import('./pages/Login'))
+const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
+const Terms = lazy(() => import('./pages/Terms'))
+const NotFound = lazy(() => import('./pages/NotFound'))
 
 function App() {
   return (

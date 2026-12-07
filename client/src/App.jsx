@@ -3,11 +3,11 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/react'
 import { ContactModalProvider } from './context/ContactModalContext'
-//import ContactModal from './components/ContactModal'
-//import FloatingWhatsApp from './components/FloatingWhatsApp'
+import ContactModal from './components/ContactModal'
+import FloatingWhatsApp from './components/FloatingWhatsApp'
 import PageLoader from './components/PageLoader'
-//import Navbar from './components/Navbar'
-//import Footer from './components/Footer'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
 import ProtectedRoute from './components/ProtectedRoute'
 
 // Lazy loaded page components for optimal performance and chunk splitting
@@ -94,4 +94,4 @@ function App() {
   )
 }
 
-export default App
+// export default App
